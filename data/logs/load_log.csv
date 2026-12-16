@@ -1,0 +1,121 @@
+timestamp,run_id,source,operation,period_start,period_end,rows,status,message
+2026-10-22 16:39:29,20261022_163859,m5_calendar,read,2011-01-29,2016-06-19,1969,success,
+2026-10-22 16:39:33,20261022_163859,m5_sales,read_aggregate,2011-01-29,2016-01-01,30490,success,"дней: 1799, отрицательных значений: 0"
+2026-10-22 16:39:37,20261022_163859,m5_prices,read_aggregate,,,6841121,success,"строк в периоде после агрегации: 7710, некорректных цен: 0, без категории: 0"
+2026-10-22 16:39:37,20261022_163859,fred_cpi,download,,,897,success,https://fred.stlouisfed.org/graph/fredgraph.csv
+2026-10-22 16:39:37,20261022_163859,fred_cpi,read,1952-01-01,2026-09-01,897,success,
+2026-10-22 16:39:38,20261022_163859,guardian_news:walmart,download,2011-01-29,2011-12-31,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-10-22 16:39:38,20261022_163859,guardian_news:walmart,download,2012-01-01,2012-12-31,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-10-22 16:39:38,20261022_163859,guardian_news:walmart,download,2013-01-01,2013-12-31,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-10-22 16:39:38,20261022_163859,guardian_news:walmart,download,2014-01-01,2014-12-31,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-10-22 16:39:38,20261022_163859,guardian_news:walmart,download,2015-01-01,2015-12-31,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-10-22 16:39:38,20261022_163859,guardian_news:walmart,download,2016-01-01,2016-01-01,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-10-22 16:39:38,20261022_163859,guardian_news:food_prices,download,2011-01-29,2011-12-31,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-10-22 16:39:38,20261022_163859,guardian_news:food_prices,download,2012-01-01,2012-12-31,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-10-22 16:39:38,20261022_163859,guardian_news:food_prices,download,2013-01-01,2013-12-31,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-10-22 16:40:01,20261022_163859,guardian_news:food_prices,download,2014-01-01,2014-12-31,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-10-22 16:40:01,20261022_163859,guardian_news:food_prices,download,2015-01-01,2015-12-31,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-10-22 16:40:01,20261022_163859,guardian_news:food_prices,download,2016-01-01,2016-01-01,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-10-22 16:40:01,20261022_163859,guardian_news:us_consumer,download,2011-01-29,2011-12-31,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-10-22 16:40:02,20261022_163859,guardian_news:us_consumer,download,2012-01-01,2012-12-31,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-10-22 16:40:02,20261022_163859,guardian_news:us_consumer,download,2013-01-01,2013-12-31,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-10-22 16:40:02,20261022_163859,guardian_news:us_consumer,download,2014-01-01,2014-12-31,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-10-22 16:40:34,20261022_163859,guardian_news:us_consumer,download,2015-01-01,2015-12-31,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-10-22 16:40:34,20261022_163859,guardian_news:us_consumer,download,2016-01-01,2016-01-01,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-10-22 16:40:34,20261022_163859,guardian_news,process_weekly,2011-01-29,2016-01-01,0,success,недель: 257
+2026-10-22 16:40:34,20261022_163859,retail_weekly,quality_check_initial,,,7710,success,найдено проблем: 0
+2026-10-22 16:40:37,20261022_163859,retail_weekly,initial_build,2011-01-29,2015-12-31,7710,success,недель: 257
+2026-10-22 16:40:39,20261022_163859,m5_calendar,read,2011-01-29,2016-06-19,1969,success,
+2026-10-22 16:40:40,20261022_163859,m5_sales,read_aggregate,2016-01-02,2016-05-22,30490,success,"дней: 142, отрицательных значений: 0"
+2026-10-22 16:40:40,20261022_163859,m5_sales,drop_incomplete_weeks,,,30,warning,недели: [11617]
+2026-10-22 16:40:43,20261022_163859,m5_prices,read_aggregate,,,6841121,success,"строк в периоде после агрегации: 750, некорректных цен: 0, без категории: 0"
+2026-10-22 16:40:43,20261022_163859,fred_cpi,download,,,897,success,https://fred.stlouisfed.org/graph/fredgraph.csv
+2026-10-22 16:40:43,20261022_163859,fred_cpi,read,1952-01-01,2026-09-01,897,success,
+2026-10-22 16:40:43,20261022_163859,guardian_news:walmart,download,2016-01-02,2016-06-19,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-10-22 16:40:43,20261022_163859,guardian_news:food_prices,download,2016-01-02,2016-06-19,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-10-22 16:40:43,20261022_163859,guardian_news:us_consumer,download,2016-01-02,2016-06-19,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-10-22 16:40:43,20261022_163859,guardian_news,process_weekly,2016-01-02,2016-06-19,0,success,недель: 25
+2026-10-22 16:40:43,20261022_163859,retail_weekly,quality_check_update,,,8310,success,найдено проблем: 0
+2026-10-22 16:40:43,20261022_163859,retail_weekly,update,2016-01-01,2016-06-19,600,success,"добавлено: 600, обновлено: 0, всего строк: 8310"
+2026-10-22 16:40:51,20261022_163859,analytics,report_all,2011-01-29,2016-05-20,8310,success,выполнено за 7.1 с
+2026-10-22 16:46:15,20261022_164613,m5_calendar,read,2011-01-29,2016-06-19,1969,success,
+2026-10-22 16:46:19,20261022_164613,m5_sales,read_aggregate,2011-01-29,2016-01-01,30490,success,"дней: 1799, отрицательных значений: 0"
+2026-10-22 16:46:23,20261022_164613,m5_prices,read_aggregate,,,6841121,success,"строк в периоде после агрегации: 7710, некорректных цен: 0, без категории: 0"
+2026-10-22 16:46:24,20261022_164613,fred_cpi,download,,,897,success,https://fred.stlouisfed.org/graph/fredgraph.csv
+2026-10-22 16:46:24,20261022_164613,fred_cpi,read,1952-01-01,2026-09-01,897,success,
+2026-10-22 16:46:28,20261022_164613,guardian_news:walmart,download,2011-01-29,2011-12-31,113,success,q=walmart
+2026-10-22 16:46:29,20261022_164613,guardian_news:walmart,download,2012-01-01,2012-12-31,157,success,q=walmart
+2026-10-22 16:46:32,20261022_164613,guardian_news:walmart,download,2013-01-01,2013-12-31,242,success,q=walmart
+2026-10-22 16:47:09,20261022_164613,guardian_news:walmart,download,2014-01-01,2014-12-31,288,success,q=walmart
+2026-10-22 16:47:13,20261022_164613,guardian_news:walmart,download,2015-01-01,2015-12-31,329,success,q=walmart
+2026-10-22 16:47:14,20261022_164613,guardian_news:walmart,download,2016-01-01,2016-01-01,1,success,q=walmart
+2026-10-22 16:47:18,20261022_164613,guardian_news:food_prices,download,2011-01-29,2011-12-31,340,success,"q=""food prices"" OR ""grocery prices"" OR ""food inflation"""
+2026-10-22 16:48:16,20261022_164613,guardian_news:food_prices,download,2012-01-01,2012-12-31,328,success,"q=""food prices"" OR ""grocery prices"" OR ""food inflation"""
+2026-10-22 16:48:19,20261022_164613,guardian_news:food_prices,download,2013-01-01,2013-12-31,227,success,"q=""food prices"" OR ""grocery prices"" OR ""food inflation"""
+2026-10-22 16:48:23,20261022_164613,guardian_news:food_prices,download,2014-01-01,2014-12-31,235,success,"q=""food prices"" OR ""grocery prices"" OR ""food inflation"""
+2026-10-22 16:48:25,20261022_164613,guardian_news:food_prices,download,2015-01-01,2015-12-31,157,success,"q=""food prices"" OR ""grocery prices"" OR ""food inflation"""
+2026-10-22 16:48:26,20261022_164613,guardian_news:food_prices,download,2016-01-01,2016-01-01,0,success,"q=""food prices"" OR ""grocery prices"" OR ""food inflation"""
+2026-10-22 16:48:33,20261022_164613,guardian_news:us_consumer,download,2011-01-29,2011-12-31,762,success,"q=""consumer spending"" OR ""retail sales"" OR ""consumer confidence"""
+2026-10-22 16:48:39,20261022_164613,guardian_news:us_consumer,download,2012-01-01,2012-12-31,632,success,"q=""consumer spending"" OR ""retail sales"" OR ""consumer confidence"""
+2026-10-22 16:48:46,20261022_164613,guardian_news:us_consumer,download,2013-01-01,2013-12-31,720,success,"q=""consumer spending"" OR ""retail sales"" OR ""consumer confidence"""
+2026-10-22 16:48:54,20261022_164613,guardian_news:us_consumer,download,2014-01-01,2014-12-31,698,success,"q=""consumer spending"" OR ""retail sales"" OR ""consumer confidence"""
+2026-10-22 16:49:00,20261022_164613,guardian_news:us_consumer,download,2015-01-01,2015-12-31,593,success,"q=""consumer spending"" OR ""retail sales"" OR ""consumer confidence"""
+2026-10-22 16:49:01,20261022_164613,guardian_news:us_consumer,download,2016-01-01,2016-01-01,0,success,"q=""consumer spending"" OR ""retail sales"" OR ""consumer confidence"""
+2026-10-22 16:49:02,20261022_164613,guardian_news,process_weekly,2011-01-29,2016-01-01,5822,success,недель: 257
+2026-10-22 16:49:02,20261022_164613,retail_weekly,quality_check_initial,,,7710,success,найдено проблем: 0
+2026-10-22 16:49:03,20261022_164613,retail_weekly,initial_build,2011-01-29,2015-12-31,7710,success,недель: 257
+2026-10-22 16:49:03,20261022_164613,m5_calendar,read,2011-01-29,2016-06-19,1969,success,
+2026-10-22 16:49:04,20261022_164613,m5_sales,read_aggregate,2016-01-02,2016-05-22,30490,success,"дней: 142, отрицательных значений: 0"
+2026-10-22 16:49:04,20261022_164613,m5_sales,drop_incomplete_weeks,,,30,warning,недели: [11617]
+2026-10-22 16:49:06,20261022_164613,m5_prices,read_aggregate,,,6841121,success,"строк в периоде после агрегации: 750, некорректных цен: 0, без категории: 0"
+2026-10-22 16:49:07,20261022_164613,fred_cpi,download,,,897,success,https://fred.stlouisfed.org/graph/fredgraph.csv
+2026-10-22 16:49:07,20261022_164613,fred_cpi,read,1952-01-01,2026-09-01,897,success,
+2026-10-22 16:49:43,20261022_164613,guardian_news:walmart,download,2016-01-02,2016-06-19,114,success,q=walmart
+2026-10-22 16:49:45,20261022_164613,guardian_news:food_prices,download,2016-01-02,2016-06-19,67,success,"q=""food prices"" OR ""grocery prices"" OR ""food inflation"""
+2026-10-22 16:49:49,20261022_164613,guardian_news:us_consumer,download,2016-01-02,2016-06-19,290,success,"q=""consumer spending"" OR ""retail sales"" OR ""consumer confidence"""
+2026-10-22 16:49:49,20261022_164613,guardian_news,process_weekly,2016-01-02,2016-06-19,471,success,недель: 25
+2026-10-22 16:49:49,20261022_164613,retail_weekly,quality_check_update,,,8310,success,найдено проблем: 0
+2026-10-22 16:49:49,20261022_164613,retail_weekly,update,2016-01-01,2016-06-19,600,success,"добавлено: 600, обновлено: 0, всего строк: 8310"
+2026-10-22 16:49:56,20261022_164613,analytics,report_all,2011-01-29,2016-05-20,8310,success,выполнено за 6.4 с
+2026-12-10 13:44:50,20261210_134435,m5_calendar,read,2011-01-29,2016-06-19,1969,success,
+2026-12-10 13:44:53,20261210_134435,m5_sales,read_aggregate,2011-01-29,2016-01-01,30490,success,"дней: 1799, отрицательных значений: 0"
+2026-12-10 13:44:54,20261210_134435,m5_prices,read_aggregate,,,6841121,success,"строк в периоде после агрегации: 7710, некорректных цен: 0, без категории: 0"
+2026-12-10 13:44:54,20261210_134435,fred_cpi,read,1952-01-01,2026-09-01,897,success,
+2026-12-10 13:44:55,20261210_134435,guardian_news,process_weekly,2011-01-29,2016-01-01,5822,success,недель: 257
+2026-12-10 13:44:55,20261210_134435,retail_weekly,quality_check_initial,,,7710,success,найдено проблем: 0
+2026-12-10 13:44:55,20261210_134435,retail_weekly,initial_build,2011-01-29,2015-12-31,7710,success,недель: 257
+2026-12-10 13:44:55,20261210_134435,m5_calendar,read,2011-01-29,2016-06-19,1969,success,
+2026-12-10 13:44:56,20261210_134435,m5_sales,read_aggregate,2016-01-02,2016-05-22,30490,success,"дней: 142, отрицательных значений: 0"
+2026-12-10 13:44:56,20261210_134435,m5_sales,drop_incomplete_weeks,,,30,warning,недели: [11617]
+2026-12-10 13:44:57,20261210_134435,m5_prices,read_aggregate,,,6841121,success,"строк в периоде после агрегации: 750, некорректных цен: 0, без категории: 0"
+2026-12-10 13:44:57,20261210_134435,fred_cpi,read,1952-01-01,2026-09-01,897,success,
+2026-12-10 13:44:57,20261210_134435,guardian_news,process_weekly,2016-01-02,2016-06-19,471,success,недель: 25
+2026-12-10 13:44:57,20261210_134435,retail_weekly,quality_check_update,,,8310,success,найдено проблем: 0
+2026-12-10 13:44:57,20261210_134435,retail_weekly,update,2016-01-01,2016-06-19,600,success,"добавлено: 600, обновлено: 0, всего строк: 8310"
+2026-12-10 13:45:00,20261210_134435,analytics,report_all,2011-01-29,2016-05-20,8310,success,выполнено за 2.8 с
+2026-12-10 14:26:38,20261210_142638,m5_calendar,read,2011-01-29,2016-06-19,1969,success,
+2026-12-10 14:26:39,20261210_142638,m5_sales,read_aggregate,2016-01-02,2016-05-22,30490,success,"дней: 142, отрицательных значений: 0"
+2026-12-10 14:26:39,20261210_142638,m5_sales,drop_incomplete_weeks,,,30,warning,недели: [11617]
+2026-12-10 14:26:40,20261210_142638,m5_prices,read_aggregate,,,6841121,success,"строк в периоде после агрегации: 750, некорректных цен: 0, без категории: 0"
+2026-12-10 14:26:40,20261210_142638,fred_cpi,download,,,898,success,https://fred.stlouisfed.org/graph/fredgraph.csv
+2026-12-10 14:26:40,20261210_142638,fred_cpi,read,1952-01-01,2026-10-01,898,success,
+2026-12-10 14:26:41,20261210_142638,guardian_news:walmart,download,2016-01-02,2016-06-19,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-12-10 14:26:41,20261210_142638,guardian_news:food_prices,download,2016-01-02,2016-06-19,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-12-10 14:26:41,20261210_142638,guardian_news:us_consumer,download,2016-01-02,2016-06-19,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-12-10 14:26:41,20261210_142638,guardian_news,process_weekly,2016-01-02,2016-06-19,471,success,недель: 25
+2026-12-10 14:26:41,20261210_142638,retail_weekly,quality_check_update,,,8310,success,найдено проблем: 0
+2026-12-10 14:26:41,20261210_142638,retail_weekly,update,2016-01-01,2016-06-19,0,success,"добавлено: 0, обновлено: 600, всего строк: 8310"
+2026-12-10 14:26:45,20261210_142642,analytics,report_all,2011-01-29,2016-05-20,8310,success,выполнено за 2.5 с
+2026-12-15 19:49:27,20261215_194926,m5_calendar,read,2011-01-29,2016-06-19,1969,success,
+2026-12-15 19:49:27,20261215_194926,m5_sales,read_aggregate,2016-01-02,2016-05-22,30490,success,"дней: 142, отрицательных значений: 0"
+2026-12-15 19:49:27,20261215_194926,m5_sales,drop_incomplete_weeks,,,30,warning,недели: [11617]
+2026-12-15 19:49:28,20261215_194926,m5_prices,read_aggregate,,,6841121,success,"строк в периоде после агрегации: 750, некорректных цен: 0, без категории: 0"
+2026-12-15 19:49:37,20261215_194926,fred_cpi,download,,,899,success,https://fred.stlouisfed.org/graph/fredgraph.csv
+2026-12-15 19:49:37,20261215_194926,fred_cpi,read,1952-01-01,2026-11-01,899,success,
+2026-12-15 19:49:37,20261215_194926,guardian_news:walmart,download,2016-01-02,2016-06-19,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-12-15 19:49:37,20261215_194926,guardian_news:food_prices,download,2016-01-02,2016-06-19,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-12-15 19:49:37,20261215_194926,guardian_news:us_consumer,download,2016-01-02,2016-06-19,,error,Неверный или заблокированный API-ключ Guardian. Получи бесплатный ключ: https://open-platform.theguardian.com/access/ и укажи его в .env (GUARDIAN_API_KEY=...).
+2026-12-15 19:49:37,20261215_194926,guardian_news,process_weekly,2016-01-02,2016-06-19,471,success,недель: 25
+2026-12-15 19:49:38,20261215_194926,retail_weekly,quality_check_update,,,8310,success,найдено проблем: 0
+2026-12-15 19:49:38,20261215_194926,retail_weekly,update,2016-01-01,2016-06-19,0,success,"добавлено: 0, обновлено: 600, всего строк: 8310"
+2026-12-15 19:49:44,20261215_194939,analytics,report_all,2011-01-29,2016-05-20,8310,success,выполнено за 3.0 с
